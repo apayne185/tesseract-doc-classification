@@ -1,0 +1,41 @@
+CUSTOMER
+NAME NAME
+COMPANY NAME COMPANY NAME
+ADDRES
+123 Business Address
+City, State ZIP
+Tel: (xxx) xxx-xxxx
+--------------------------------------------------
+
+INVOICE
+
+Invoice Number: DATE
+Date: UNKNOWN
+Due Date: UNKNOWN
+
+Bill To:
+NAME NAME
+COMPANY NAME COMPANY NAME
+ADDRESS ADDRESS
+Customer Address
+Customer City, State ZIP
+
+--------------------------------------------------
+ITEM                            QTY   RATE      AMOUNT
+--------------------------------------------------
+Services                        1    $0.00      $0.00
+--------------------------------------------------
+Subtotal:                                $0.00
+Tax:                                     $0.00
+TOTAL:                                   $0.00
+--------------------------------------------------
+
+Payment Terms: Net 30 days
+Payment Methods: Bank Transfer, Credit Card
+
+Notes:
+This is a structured representation of the original PDF invoice.
+Some details may be estimated or placeholder values.
+
+--------------------------------------------------
+This is a computer-generated invoice. No signature required.

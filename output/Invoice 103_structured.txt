@@ -1,0 +1,40 @@
+155 WEST STREET, WEWORK 01/14/2023
+123 Business Address
+City, State ZIP
+Tel: (xxx) xxx-xxxx
+--------------------------------------------------
+
+INVOICE
+
+Invoice Number: Number
+Date: 01/14/2023
+Due Date: UNKNOWN
+
+Bill To:
+Tazzy
+8 Becker Avenue
+Changcun
+884
+Customer Address
+Customer City, State ZIP
+
+--------------------------------------------------
+ITEM                            QTY   RATE      AMOUNT
+--------------------------------------------------
+Service Fee                    1    1737       1737
+Additional Fee                 1    139        139
+--------------------------------------------------
+Subtotal:                                $0.00
+Tax:                                     $0.00
+TOTAL:                                   $0.00
+--------------------------------------------------
+
+Payment Terms: Net 30 days
+Payment Methods: Bank Transfer, Credit Card
+
+Notes:
+This is a structured representation of the original PDF invoice.
+Some details may be estimated or placeholder values.
+
+--------------------------------------------------
+This is a computer-generated invoice. No signature required.

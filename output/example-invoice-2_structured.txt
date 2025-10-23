@@ -1,0 +1,42 @@
+NAME
+DEAR MS.JANE DOE,
+PLEASE FIND BELOW ACOST
+123 Business Address
+City, State ZIP
+Tel: (xxx) xxx-xxxx
+--------------------------------------------------
+
+INVOICE
+
+Invoice Number: YourStreet
+Date: UNKNOWN
+Due Date: UNKNOWN
+
+Bill To:
+Company Name
+Dear Ms.Jane Doe,
+Please find below ac
+Customer Address
+Customer City, State ZIP
+
+--------------------------------------------------
+ITEM                            QTY   RATE      AMOUNT
+--------------------------------------------------
+1 Supporting ofin-house projec 1    5000.00    5000.00
+2                              1    a          a
+3                              1    -          -
+--------------------------------------------------
+Subtotal:                                $0.00
+Tax:                                     $0.00
+TOTAL:                                   000.00
+--------------------------------------------------
+
+Payment Terms: Net 30 days
+Payment Methods: Bank Transfer, Credit Card
+
+Notes:
+This is a structured representation of the original PDF invoice.
+Some details may be estimated or placeholder values.
+
+--------------------------------------------------
+This is a computer-generated invoice. No signature required.

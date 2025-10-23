@@ -1,0 +1,10 @@
+{
+    "invoice_number": "YourStreet",
+    "invoice_date": null,
+    "due_date": "Net 30",
+    "total_amount": "$0.00",
+    "issuer_name": "Name\nDear Ms.Jane Doe,\nPlease find below ac\nCustome",
+    "recipient_name": "Company Name\nDear Ms.Jane Doe,\nPlease find below ac",
+    "file_name": "example-invoice-2_structured.txt",
+    "file_type": "txt"
+}

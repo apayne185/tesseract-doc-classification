@@ -1,0 +1,10 @@
+{
+    "invoice_number": "Payment",
+    "invoice_date": "January 25, 2016",
+    "due_date": "January 25, 2016",
+    "total_amount": "$84.15",
+    "issuer_name": "City, State ZIP",
+    "recipient_name": "FEES OF\n123 Business Address\nCity, State ZIP\nTel",
+    "file_name": "wordpress-pdf-invoice-plugin-sample_structured.txt",
+    "file_type": "txt"
+}

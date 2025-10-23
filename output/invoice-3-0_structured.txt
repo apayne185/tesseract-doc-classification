@@ -1,0 +1,39 @@
+TEL: +49 8031 32761  EMAIL: CONTACT@NEID.DE
+123 Business Address
+City, State ZIP
+Tel: (xxx) xxx-xxxx
+--------------------------------------------------
+
+INVOICE
+
+Invoice Number: 4235
+Date: October 12, 2021
+Due Date: November 12, 2021
+
+Bill To:
+Ship To  
+October 12, 2021  Obacht AG  
+Heidelberge
+Customer Address
+Customer City, State ZIP
+
+--------------------------------------------------
+ITEM                            QTY   RATE      AMOUNT
+--------------------------------------------------
+Color: Blue 762-88-0358        1    45400      45400
+Color: Red 630-35-4784         1    12100      12100
+--------------------------------------------------
+Subtotal:                                $0.00
+Tax:                                     $0.00
+TOTAL:                                   $0.00
+--------------------------------------------------
+
+Payment Terms: Net 30 days
+Payment Methods: Bank Transfer, Credit Card
+
+Notes:
+This is a structured representation of the original PDF invoice.
+Some details may be estimated or placeholder values.
+
+--------------------------------------------------
+This is a computer-generated invoice. No signature required.

@@ -1,0 +1,10 @@
+{
+    "invoice_number": "VENDOR",
+    "invoice_date": "July 8, 2011",
+    "due_date": "Net 30",
+    "total_amount": "$510.75",
+    "issuer_name": "ADDRESSDATE\n123 Business Address\nCity, State ZIP\nTe",
+    "recipient_name": "NYU\nCustomer Address\nCustomer City, State ZIP",
+    "file_name": "bbab374c-254a-4ec1-98c0-4efa34185766_Sample_Vendor_Invoice_structured.txt",
+    "file_type": "txt"
+}

@@ -1,0 +1,9 @@
+invoice_number,invoice_date,due_date,total_amount,issuer_name,recipient_name,file_name,file_type
+YourStreet,,,125.00,"Name
+Dear Ms.Jane Doe,
+Please find below acost","Company Name
+Dear Ms.Jane Doe,
+Please find below ac",inv2.pdf,pdf
+135,06/23/2018,,50.00,Description Total,"John Smit h 
+123 Oak Ave.
+   Los A ngeles, CA 90017",inv1.pdf,pdf

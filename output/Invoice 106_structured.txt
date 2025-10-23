@@ -1,0 +1,40 @@
+155 WEST STREET, WEWORK 01/28/2023
+123 Business Address
+City, State ZIP
+Tel: (xxx) xxx-xxxx
+--------------------------------------------------
+
+INVOICE
+
+Invoice Number: Number
+Date: 01/28/2023
+Due Date: UNKNOWN
+
+Bill To:
+Yombu
+4 Claremont Street
+Mikhaylovka
+782
+Customer Address
+Customer City, State ZIP
+
+--------------------------------------------------
+ITEM                            QTY   RATE      AMOUNT
+--------------------------------------------------
+Service Fee                    1    4519       4519
+Additional Fee                 1    142        142
+--------------------------------------------------
+Subtotal:                                $0.00
+Tax:                                     $0.00
+TOTAL:                                   $0.00
+--------------------------------------------------
+
+Payment Terms: Net 30 days
+Payment Methods: Bank Transfer, Credit Card
+
+Notes:
+This is a structured representation of the original PDF invoice.
+Some details may be estimated or placeholder values.
+
+--------------------------------------------------
+This is a computer-generated invoice. No signature required.

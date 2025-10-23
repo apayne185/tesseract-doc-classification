@@ -1,0 +1,37 @@
+DATE OF INVOICE. LATE PAYMENT IS SUBJECT TO FEES OF
+123 Business Address
+City, State ZIP
+Tel: (xxx) xxx-xxxx
+--------------------------------------------------
+
+INVOICE
+
+Invoice Number: Payment
+Date: January 25, 2016
+Due Date: January 31, 2016
+
+Bill To:
+fees of 5
+Customer Address
+Customer City, State ZIP
+
+--------------------------------------------------
+ITEM                            QTY   RATE      AMOUNT
+--------------------------------------------------
+1.00Web                        1    Design     Design
+This is a sample description.. 1    $85.00     $85.00
+--------------------------------------------------
+Subtotal:                                $84.15
+Tax:                                     $9.35
+TOTAL:                                   $93.50
+--------------------------------------------------
+
+Payment Terms: Net 30 days
+Payment Methods: Bank Transfer, Credit Card
+
+Notes:
+This is a structured representation of the original PDF invoice.
+Some details may be estimated or placeholder values.
+
+--------------------------------------------------
+This is a computer-generated invoice. No signature required.

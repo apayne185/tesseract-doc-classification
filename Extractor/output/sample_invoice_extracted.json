@@ -1,0 +1,9 @@
+{
+    "invoice_number": "INV-2023-0475",
+    "invoice_date": "05/15/2023",
+    "due_date": "06/15/2023",
+    "total_amount": "$10250.00",
+    "issuer_name": "ABC COMPANY",
+    "recipient_name": "XYZ Corporation",
+    "file_name": "sample_invoice.txt"
+}

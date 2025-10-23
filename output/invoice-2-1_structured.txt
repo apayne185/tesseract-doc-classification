@@ -1,0 +1,41 @@
+CONINCORPORATED
+123 Business Address
+City, State ZIP
+Tel: (xxx) xxx-xxxx
+--------------------------------------------------
+
+INVOICE
+
+Invoice Number: 0012
+Date: 27.08.2019
+Due Date: 27.08.2019
+
+Bill To:
+Caitlin Roberts  
+Awthentikz  
+89 Annfield Rd  
+BEA
+Customer Address
+Customer City, State ZIP
+
+--------------------------------------------------
+ITEM                            QTY   RATE      AMOUNT
+--------------------------------------------------
+305 Fleet                      1    Rd         Rd
+GU51                           1    3BU        3BU
+012 5261                       1    2116       2116
+--------------------------------------------------
+Subtotal:                                $731.44
+Tax:                                     $81.27
+TOTAL:                                   812.71
+--------------------------------------------------
+
+Payment Terms: Net 30 days
+Payment Methods: Bank Transfer, Credit Card
+
+Notes:
+This is a structured representation of the original PDF invoice.
+Some details may be estimated or placeholder values.
+
+--------------------------------------------------
+This is a computer-generated invoice. No signature required.

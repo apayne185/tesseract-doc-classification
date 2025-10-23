@@ -1,0 +1,522 @@
+/* Main styles for the document classifier & invoice extractor */
+
+/* Base styles and reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar Styles */
+.sidebar {
+    width: 250px;
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-header {
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #333;
+}
+
+.sidebar-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+/* Updated Sidebar Button Styles */
+.sidebar-btn {
+    width: 100%;
+    height: 50px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    background: #1976d2;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 1px 1px 3px rgba(0,0,0,0.15);
+    position: relative;
+    overflow: hidden;
+}
+
+.sidebar-btn, .sidebar-btn span {
+    transition: 600ms;
+}
+
+.sidebar-btn .text {
+    transform: translateX(15px);
+    color: white;
+    font-weight: bold;
+    z-index: 10;
+}
+
+.sidebar-btn .icon {
+    position: absolute;
+    border-left: 1px solid #ffffff;
+    transform: translateX(calc(100% - 40px));
+    height: 40px;
+    width: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    right: 0;
+}
+
+.sidebar-btn i {
+    font-size: 15px;
+    color: #eee;
+}
+
+.sidebar-btn:hover {
+    background: #0d62b9;
+}
+
+.sidebar-btn:hover .text {
+    color: transparent;
+}
+
+.sidebar-btn:hover .icon {
+    width: 100%;
+    border-left: none;
+    transform: translateX(0);
+}
+
+.sidebar-btn:focus {
+    outline: none;
+}
+
+.sidebar-btn:active .icon i {
+    transform: scale(0.8);
+}
+
+.sidebar-btn.active {
+    background-color: #0d47a1;
+}
+
+/* Toggle Switch - New Design */
+.toggle-container {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid #333;
+    display: flex;
+    padding-right: 15px;
+}
+
+.mode-toggle-container {
+    margin: auto;
+    color: #e0e0e0;
+    font-weight: 600;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+}
+
+.toggle {
+    width: 34px;
+    height: 80px;
+    background-color: #333;
+    border-radius: 1.2rem;
+    padding: .25rem 0;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    transition: background-color 300ms 300ms;
+    margin: 0 10px;
+}
+
+.toggle__circle {
+    width: 26px;
+    height: 26px;
+    background-color: #e0e0e0;
+    border-radius: 50%;
+    margin-top: calc(80px - (.25rem * 2) - 26px);
+    transition: margin 500ms ease-in-out;
+}
+
+.toggle-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 2.5;
+}
+
+.toggle-text span {
+    margin-bottom: 10px;
+}
+
+.toggle-text span:first-child {
+    margin-bottom: 0;
+    margin-top: 10px;
+}
+
+#moduleToggle:checked + .toggle > .toggle__circle {
+    margin-top: 0;
+}
+
+#moduleToggle:checked + .toggle {
+    background-color: #1976d2;
+}
+
+/* Main Content Area */
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+header {
+    background-color: #1e1e1e;
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+header h1 {
+    font-weight: 600;
+    color: #e0e0e0;
+}
+
+/* Main Panel */
+.main-panel {
+    flex: 1;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* Upload Section */
+.upload-section {
+    background-color: #1e1e1e;
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.upload-section h2 {
+    margin-bottom: 1.5rem;
+    color: #e0e0e0;
+}
+
+/* Updated Drop Area with Gradient Effect */
+.drop-area {
+    background-image: linear-gradient(163deg, #00ff75 0%, #3700ff 100%);
+    border-radius: 20px;
+    padding: 4px;
+    margin-bottom: 1.5rem;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.drop-area:hover {
+    box-shadow: 0px 0px 30px 1px rgba(0, 255, 117, 0.30);
+}
+
+.drop-area.highlight {
+    box-shadow: 0px 0px 40px 2px rgba(0, 255, 117, 0.40);
+}
+
+.drop-area-inner {
+    background-color: #1a1a1a;
+    border-radius: 18px;
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.2s;
+}
+
+.drop-area-inner:hover {
+    transform: scale(0.98);
+}
+
+.drop-area-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.drop-area-content i {
+    color: #1976d2;
+}
+
+.browse-btn {
+    position: relative;
+    font-size: 1.0em;
+    padding: 0.7em 1.4em;
+    background-color: #2a2a2a;
+    text-decoration: none;
+    border: none;
+    border-radius: 0.5em;
+    color: #1976d2;
+    box-shadow: 0.5em 0.5em 0.5em rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
+  
+.browse-btn::before {
+    position: absolute;
+    content: '';
+    height: 0;
+    width: 0;
+    top: 0;
+    left: 0;
+    background: linear-gradient(135deg, #1a1a1a 0%, #1a1a1a 50%, rgba(0,0,0,0) 50%, rgba(0,0,0,0) 60%);
+    border-radius: 0 0 0.5em 0;
+    box-shadow: 0.2em 0.2em 0.2em rgba(0, 0, 0, 0.3);
+    transition: 0.3s;
+}
+  
+.browse-btn:hover::before {
+    width: 1.6em;
+    height: 1.6em;
+}
+  
+.browse-btn:active {
+    box-shadow: 0.2em 0.2em 0.3em rgba(0, 0, 0, 0.3);
+    transform: translate(0.1em, 0.1em);
+}
+
+.upload-btn-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+
+.upload-btn {
+    background-color: #1976d2;
+    color: white;
+    border: none;
+    padding: 0.8rem 2rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.3s;
+}
+
+.upload-btn:hover:not(:disabled) {
+    background-color: #0d47a1;
+}
+
+.upload-btn:disabled {
+    background-color: #333;
+    color: #666;
+    cursor: not-allowed;
+}
+
+.selected-file {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #aaa;
+    padding: 10px;
+    background-color: #252525;
+    border-radius: 6px;
+}
+
+/* Loading Section */
+.loading-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem;
+    background-color: #1e1e1e;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.spinner {
+    margin-bottom: 1.5rem;
+    color: #1976d2;
+}
+
+/* Results Section */
+.results-section {
+    background-color: #1e1e1e;
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.results-header {
+    margin-bottom: 1.5rem;
+}
+
+.classification-result {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid #333;
+}
+
+.result-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 1rem;
+    background-color: #252525;
+    border-radius: 6px;
+}
+
+.result-label {
+    font-weight: 500;
+}
+
+.result-value {
+    color: #1976d2;
+    font-weight: 600;
+}
+
+/* Invoice Data */
+.invoice-data {
+    margin-top: 1.5rem;
+}
+
+.invoice-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.extracted-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1rem;
+    background-color: #252525;
+    border-radius: 6px;
+}
+
+.field-name {
+    font-size: 0.9rem;
+    color: #aaa;
+    font-weight: bold;
+}
+
+.field-value {
+    font-weight: 600;
+    color: #e0e0e0;
+}
+
+/* Extract and Back Buttons */
+.extract-btn {
+    background-color: #34a853;
+    color: white;
+    border: none;
+    padding: 0.8rem 2rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.3s;
+    margin-top: 1rem;
+    display: inline-block;
+}
+
+.extract-btn:hover {
+    background-color: #2d8d46;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.download-btn {
+    background-color: #1976d2;
+    color: white;
+    border: none;
+    padding: 0.8rem 2rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.3s;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.download-btn:hover {
+    background-color: #0d62b9;
+    color: white;
+    text-decoration: none;
+}
+
+.back-btn {
+    background-color: #555;
+    color: white;
+    border: none;
+    padding: 0.8rem 2rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.3s;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.back-btn:hover {
+    background-color: #444;
+}
+
+/* Non-Invoice Message */
+.non-invoice-message {
+    text-align: center;
+    padding: 2rem;
+    background-color: #252525;
+    border-radius: 6px;
+    color: #aaa;
+    margin-bottom: 1.5rem;
+}
+
+/* Footer */
+footer {
+    background-color: #1e1e1e;
+    padding: 1rem 2rem;
+    border-top: 1px solid #333;
+    font-size: 0.9rem;
+    color: #aaa;
+    margin-top: auto;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Utility Classes */
+.hidden {
+    display: none;
+}
+
+.mt-3 {
+    margin-top: 1rem;
+}
+
+/* Animation for loading spinner */
+@keyframes spinner {
+    to { transform: rotate(360deg); }
+}
+
+.spinner-border {
+    width: 3rem;
+    height: 3rem;
+} 

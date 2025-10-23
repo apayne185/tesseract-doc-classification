@@ -1,0 +1,10 @@
+{
+    "invoice_number": "Number",
+    "invoice_date": "01/14/2023",
+    "due_date": "Net 30",
+    "total_amount": "$0.00",
+    "issuer_name": "City, State ZIP",
+    "recipient_name": "Tazzy\n8 Becker Avenue\nChangcun\n884\nCustomer Address",
+    "file_name": "Invoice 103_structured.txt",
+    "file_type": "txt"
+}

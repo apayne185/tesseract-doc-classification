@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DocClassifier & Invoice Extractor</title>
+    <link rel="stylesheet" href="/static/css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <h3>Menu</h3>
+            </div>
+            <div class="sidebar-buttons">
+                <button class="sidebar-btn active">
+                    <span class="text">Classify & Extract</span>
+                    <span class="icon">
+                        <i class="fas fa-home"></i>
+                    </span>
+                </button>
+                <button class="sidebar-btn">
+                    <span class="text">Upload History</span>
+                    <span class="icon">
+                        <i class="fas fa-history"></i>
+                    </span>
+                </button>
+                <button class="sidebar-btn">
+                    <span class="text">Documentation</span>
+                    <span class="icon">
+                        <i class="fas fa-book"></i>
+                    </span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Header -->
+            <header>
+                <h1>DocClassifier & Invoice Extractor</h1>
+            </header>
+
+            <!-- Main Panel -->
+            <div class="main-panel">
+                <!-- Upload Section -->
+                <div class="upload-section" id="upload-section">
+                    <h2>Upload Document</h2>
+                    <div class="drop-area" id="drop-area">
+                        <div class="drop-area-inner">
+                            <div class="drop-area-content">
+                                <i class="fas fa-file-upload fa-3x"></i>
+                                <p>Drag & drop your PDF file here</p>
+                                <p>or</p>
+                                <button class="browse-btn">Browse Files</button>
+                                <input type="file" id="fileInput" accept=".pdf" hidden>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="upload-btn-container">
+                        <button class="upload-btn" id="upload-btn" disabled>Upload Document</button>
+                    </div>
+                    <div class="selected-file" id="file-info" style="display: none;">
+                        <span id="selected-filename"></span>
+                    </div>
+                </div>
+
+                <!-- Loading Spinner -->
+                <div id="loading-section" class="loading-section hidden">
+                    <div class="spinner">
+                        <i class="fas fa-spinner fa-spin fa-3x"></i>
+                    </div>
+                    <p>Processing your document...</p>
+                </div>
+
+                <!-- Results Section -->
+                <div id="result-section" class="results-section hidden">
+                    <div class="results-header">
+                        <h2>Classification Results</h2>
+                    </div>
+                    
+                    <div class="classification-result">
+                        <div class="result-item">
+                            <span class="result-label">Document Type:</span>
+                            <span class="result-value" id="document-type">-</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-label">Confidence:</span>
+                            <span class="result-value" id="confidence">High</span>
+                        </div>
+                    </div>
+
+                    <!-- Invoice Extraction Option (only shown for invoices) -->
+                    <div id="invoice-option" class="hidden">
+                        <p>This document is classified as an invoice. Would you like to extract information from it?</p>
+                        <button id="extract-btn" class="extract-btn">Extract Invoice Data</button>
+                    </div>
+                    
+                    <!-- Non-Invoice Message (shown for non-invoices) -->
+                    <div id="nonInvoiceMessage" class="non-invoice-message hidden">
+                        <p>No extraction available for this document type.</p>
+                    </div>
+                    
+                    <!-- Try Another Document Button -->
+                    <button id="new-document-btn" class="upload-btn mt-3">Process Another Document</button>
+                </div>
+
+                <!-- Extraction Result Section -->
+                <div id="extraction-section" class="results-section hidden">
+                    <div class="results-header">
+                        <h2>Extracted Invoice Data</h2>
+                    </div>
+                    
+                    <div class="invoice-data">
+                        <div class="invoice-grid" id="extracted-data">
+                            <!-- Dynamic content will be added here -->
+                        </div>
+                        
+                        <div class="action-buttons">
+                            <a id="download-link" class="download-btn" href="#" target="_blank">
+                                <i class="fas fa-download"></i> Download JSON
+                            </a>
+                            <button id="back-to-result-btn" class="back-btn">
+                                <i class="fas fa-arrow-left"></i> Back
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <footer>
+                <div class="footer-content">
+                    <p>© 2025 Stats Group</p>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="/static/js/main.js"></script>
+</body>
+</html> 

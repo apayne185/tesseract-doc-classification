@@ -1,0 +1,48 @@
+ACME CORPORATION
+123 Business Avenue
+New York, NY 10001
+Tel: (212) 555-1234
+Email: billing@acmecorp.com
+------------------------------------------------
+
+INVOICE
+
+Invoice Number: INV-2023-04251
+Date: April 25, 2023
+Due Date: May 25, 2023
+
+Bill To:
+John Smith
+XYZ Company
+456 Commerce Street
+Boston, MA 02110
+Customer ID: CUST-1005
+
+------------------------------------------------
+ITEM                            QTY   RATE      AMOUNT
+------------------------------------------------
+Web Development Services         1    $2,500.00  $2,500.00
+Website Hosting (Annual)         1    $240.00    $240.00
+Domain Registration              1    $15.99     $15.99
+------------------------------------------------
+                                       Subtotal: $2,755.99
+                                       Tax (8%):  $220.48
+                                       TOTAL:    $2,976.47
+------------------------------------------------
+
+Payment Terms: Net 30 days
+Payment Methods: Bank Transfer, Credit Card
+
+Bank Details:
+Bank: National Bank
+Account Name: ACME Corporation
+Account Number: 1234567890
+Routing Number: 021000089
+
+Notes:
+Thank you for your business! Please include the invoice number in your payment reference.
+For questions regarding this invoice, please contact our accounting department:
+accounting@acmecorp.com
+
+------------------------------------------------
+This is a computer-generated invoice. No signature required. 

@@ -1,0 +1,10 @@
+{
+    "invoice_number": "YourStreet",
+    "invoice_date": null,
+    "due_date": null,
+    "total_amount": "125.00",
+    "issuer_name": "Name\nDear Ms.Jane Doe,\nPlease find below acost",
+    "recipient_name": "Company Name\nDear Ms.Jane Doe,\nPlease find below ac",
+    "file_name": "inv2.pdf",
+    "file_type": "pdf"
+}

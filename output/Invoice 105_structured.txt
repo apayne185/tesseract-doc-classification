@@ -1,0 +1,38 @@
+JOHANNESBURG
+123 Business Address
+City, State ZIP
+Tel: (xxx) xxx-xxxx
+--------------------------------------------------
+
+INVOICE
+
+Invoice Number: TOTAL
+Date: 2018/09/01
+Due Date: UNKNOWN
+
+Bill To:
+IDINVOICE
+Customer Address
+Customer City, State ZIP
+
+--------------------------------------------------
+ITEM                            QTY   RATE      AMOUNT
+--------------------------------------------------
+Service Fee 9 200,00 1         1    800,00     800,00
+Additional Services 5 75,00    1    375,00     375,00
+2                              1    175,00     175,00
+--------------------------------------------------
+Subtotal:                                $0.00
+Tax:                                     $0.00
+TOTAL:                                   $0.00
+--------------------------------------------------
+
+Payment Terms: Net 30 days
+Payment Methods: Bank Transfer, Credit Card
+
+Notes:
+This is a structured representation of the original PDF invoice.
+Some details may be estimated or placeholder values.
+
+--------------------------------------------------
+This is a computer-generated invoice. No signature required.

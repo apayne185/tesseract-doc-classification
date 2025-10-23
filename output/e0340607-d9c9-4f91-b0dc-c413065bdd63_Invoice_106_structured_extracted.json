@@ -1,0 +1,10 @@
+{
+    "invoice_number": "Number",
+    "invoice_date": "01/28/2023",
+    "due_date": "Net 30",
+    "total_amount": "$0.00",
+    "issuer_name": "City, State ZIP",
+    "recipient_name": "Yombu\n4 Claremont Street\nMikhaylovka\n782\nCustomer A",
+    "file_name": "e0340607-d9c9-4f91-b0dc-c413065bdd63_Invoice_106_structured.txt",
+    "file_type": "txt"
+}

@@ -1,0 +1,38 @@
+DESCRIPTION TOTAL
+123 Business Address
+City, State ZIP
+Tel: (xxx) xxx-xxxx
+--------------------------------------------------
+
+INVOICE
+
+Invoice Number: 135
+Date: 06/23/2018
+Due Date: 06/23/2018
+
+Bill To:
+John Smit h 
+123 Oak Ave.
+   Los A ngeles, CA 90017
+Customer Address
+Customer City, State ZIP
+
+--------------------------------------------------
+ITEM                            QTY   RATE      AMOUNT
+--------------------------------------------------
+Services                        1    $0.00      $0.00
+--------------------------------------------------
+Subtotal:                                $45.00
+Tax:                                     $5.00
+TOTAL:                                   50.00
+--------------------------------------------------
+
+Payment Terms: Net 30 days
+Payment Methods: Bank Transfer, Credit Card
+
+Notes:
+This is a structured representation of the original PDF invoice.
+Some details may be estimated or placeholder values.
+
+--------------------------------------------------
+This is a computer-generated invoice. No signature required.

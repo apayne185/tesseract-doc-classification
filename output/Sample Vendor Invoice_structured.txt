@@ -1,0 +1,36 @@
+NAMEINVOICEVENDOR ADDRESSDATE
+123 Business Address
+City, State ZIP
+Tel: (xxx) xxx-xxxx
+--------------------------------------------------
+
+INVOICE
+
+Invoice Number: Vendor
+Date: July 8, 2011
+Due Date: UNKNOWN
+
+Bill To:
+NYU
+Customer Address
+Customer City, State ZIP
+
+--------------------------------------------------
+ITEM                            QTY   RATE      AMOUNT
+--------------------------------------------------
+Services                        1    $0.00      $0.00
+--------------------------------------------------
+Subtotal:                                $510.75
+Tax:                                     $56.75
+TOTAL:                                   567.50
+--------------------------------------------------
+
+Payment Terms: Net 30 days
+Payment Methods: Bank Transfer, Credit Card
+
+Notes:
+This is a structured representation of the original PDF invoice.
+Some details may be estimated or placeholder values.
+
+--------------------------------------------------
+This is a computer-generated invoice. No signature required.

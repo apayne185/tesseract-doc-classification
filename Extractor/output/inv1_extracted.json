@@ -1,0 +1,10 @@
+{
+    "invoice_number": "135",
+    "invoice_date": "06/23/2018",
+    "due_date": null,
+    "total_amount": "50.00",
+    "issuer_name": "Description Total",
+    "recipient_name": "John Smit h \n123 Oak Ave.\n   Los A ngeles, CA 90017",
+    "file_name": "inv1.pdf",
+    "file_type": "pdf"
+}

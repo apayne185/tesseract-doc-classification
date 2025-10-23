@@ -1,0 +1,10 @@
+{
+    "invoice_number": "DATE",
+    "invoice_date": null,
+    "due_date": "Net 30",
+    "total_amount": "$0.00",
+    "issuer_name": "NAME COMPANY NAME\nADDRES\n123 Business Address\nCity,",
+    "recipient_name": "NAME NAME\nCOMPANY NAME COMPANY NAME\nADDRES\n123 Busi",
+    "file_name": "Purchase-Order-Template-01-TemplateLab_structured.txt",
+    "file_type": "txt"
+}
